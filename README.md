@@ -1,5 +1,7 @@
 # Awesome Android Reverse Engineering
 
+**简体中文** · [English](README.en.md)
+
 安卓逆向相关**主工具 / MCP / 脚本 / 增强与注入组件（社区俗称「武器」）**精选清单，结构对齐 [awesome-re-mcp](https://github.com/h00klod0er/awesome-re-mcp)。欢迎 PR。
 
 > 范围：APK/DEX 静态分析、动态插桩、Root/注入框架、Frida 脚本与 Gadget、Android RE MCP、学习资源。  
