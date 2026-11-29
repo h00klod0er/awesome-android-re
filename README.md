@@ -85,6 +85,7 @@ Python 安卓分析库：DEX/APK 解析、控制流、脚本化审计。
 | [yfe404/frida-mcp](https://github.com/yfe404/frida-mcp) | 29| 2026-07-20| Frida 17 MCP（大量 tools） | 含拉 APK、jadx、unpin 等 |
 | [cbxss/frida-mcp](https://github.com/cbxss/frida-mcp) | 15| 2026-01-24| Frida MCP（Python） | 设备/进程/Java hook |
 | [majimboo/rexd-frida-mcp](https://github.com/majimboo/rexd-frida-mcp) | 2| 2026-04-05| Frida 通用 RE MCP | 亦收录于 awesome-re-mcp |
+| [boy-offi9-inc/hexforge-gateway](https://github.com/boy-offi9-inc/hexforge-gateway) | 14| 2026-11-29| 自托管安卓 RE 工作区 MCP：调度 apkid/jadx/apktool/frida，知识图谱 + 证据核验 | 官方 MCP Registry 收录，localhost 默认 |
 
 ---
 
