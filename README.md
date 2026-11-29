@@ -106,6 +106,8 @@ Python 安卓分析库：DEX/APK 解析、控制流、脚本化审计。
 | [reversenseorg/dexcalibur](https://github.com/reversenseorg/dexcalibur) | 1,193| 2026-10-02| 安卓逆向辅助平台（Dexcalibur 系） | 动态+静态工作流 |
 | [strazzere/android-unpacker](https://github.com/strazzere/android-unpacker) | 1,185| 2020-01-20| 经典脱壳思路实现 | Defcon 演讲相关 |
 | [bkerler/edl](https://github.com/bkerler/edl) | 2,726| 2026-09-19| Qualcomm EDL/Firehose | 底层刷写/拉取向 |
+| [ChowChowSonic/apkhound](https://github.com/ChowChowSonic/apkhound) | 2| 2026-11-18| APK 版本对比：方法级 DEX 差异、权限差异和调用图 | Rust CLI，暂无 GitHub Release |
+| [SHalimoosavi/SYJ-RE-Workstation](https://github.com/SHalimoosavi/SYJ-RE-Workstation) | 1| 2026-11-14| 静态采集 APK 的 SHA-256、清单、权限和归档信息 | Debian 系 Bash 工作流，v0.1.0 早期版 |
 
 \* 表中日期以仓库 `pushed_at` 实时刷新为准。
 
